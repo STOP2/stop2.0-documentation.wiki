@@ -1,6 +1,7 @@
 # Työskentelyajat
 - koko tiimin yhteinen tapaaminen joka maanantai klo 10:00
 - daily scrum?
+- be-tiimi: ma 10-14, ti 9-17
 
 # Tyyli
 - Muuttujat, luokat ja dokumentointi englanniksi.
