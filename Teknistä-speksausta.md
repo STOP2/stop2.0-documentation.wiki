@@ -2,7 +2,7 @@
     - Python 3.5.2 ja Flask
     - PyCharm (IDE) asennus: Lataa PyCharm Professional koneellesi osoitteesta https://www.jetbrains.com/pycharm/ . Hae opiskelijalisenssiä osoitteesta https://www.jetbrains.com/student/ sähköpostilla etunimi.sukunimi@helsinki.fi, jonka jälkeen saat sähköpostiisi tulevasta linkistä luotua opiskelijatunnuksen, jolla voit aktivoida ohjelman.
 - Mobiili-frontend
-    - [React Native](https://facebook.github.io/react-native/)/[React](https://facebook.github.io/react/)/[PhoneGap](http://phonegap.com)?
+    - React Native + Flow, ide-suosituksena Nuclide, testaukseen ehkä Jest?
 - Kuljettajapääte-frontend
     - HTML5
 
