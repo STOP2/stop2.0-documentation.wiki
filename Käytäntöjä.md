@@ -1,3 +1,7 @@
+# Työskentelyajat
+- koko tiimin yhteinen tapaaminen joka maanantai klo 10:00
+- daily scrum?
+
 # Tyyli
 - Muuttujat, luokat ja dokumentointi englanniksi.
 - Pythonissa PEP8
