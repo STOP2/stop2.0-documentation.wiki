@@ -3,7 +3,7 @@
 - Pythonissa PEP8
 
 # Commitit
-- muutokset tehdään omiin brancheihin lukuunottamatta bugifixejä ja dokumentaatiota
+- muutokset tehdään omiin brancheihin lukuunottamatta bugifixejä ja dokumentaatiota, jotka saa tehdä suoraan masteriin tarvittaessa
 - kun toiminnallisuus on valmis, tehdään pull request ja koodi katselmoidaan ennen sen mergeämistä
 - yksi commit edustaa yhtä toiminnallisuutta
 
