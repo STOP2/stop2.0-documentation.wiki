@@ -1,0 +1,1 @@
+- Muuttujat, kommentointi ja git commitit **englanniksi**
