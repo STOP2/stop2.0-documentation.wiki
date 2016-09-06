@@ -1,2 +1,1 @@
-* [Aloitustapaaminen](Aloitustapaaminen)
 * [Tapaamismuistiot](Tapaamismuistiot)
