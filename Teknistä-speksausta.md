@@ -10,3 +10,5 @@
 * [Reittiopas Beta](https://beta.reittiopas.fi)
 
 * [Reittiopas API:n dokumentaatio](http://developer.reittiopas.fi/pages/en/home.php)
+
+* [Selaimessa toimiva konsoli GraphQL-kyselyjen testaamiseen](http://dev.hsl.fi/graphql/console/)
