@@ -8,3 +8,5 @@
 
 * [HSL Tyyliopas](https://www.hsl.fi/tyyliopas)
 * [Reittiopas Beta](https://beta.reittiopas.fi)
+
+* [Reittiopas API:n dokumentaatio](http://developer.reittiopas.fi/pages/en/home.php)
