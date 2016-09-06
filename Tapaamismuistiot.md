@@ -1,1 +1,1 @@
-tähän muistiot jokaisesta tapaamisesta
+- [Aloitustapaaminen](Aloitustapaaminen)
