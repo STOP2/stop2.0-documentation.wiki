@@ -4,7 +4,7 @@
 
 # Commitit
 - muutokset tehdään omiin brancheihin lukuunottamatta bugifixejä ja dokumentaatiota, jotka saa tehdä suoraan masteriin tarvittaessa
-- kun toiminnallisuus on valmis, tehdään pull request ja koodi katselmoidaan ennen sen mergeämistä
+- kun toiminnallisuus on valmis, tehdään pull request ja koodi katselmoidaan ennen sen mergeämistä masteriin
 - yksi commit edustaa yhtä toiminnallisuutta
 
 # Branchit
