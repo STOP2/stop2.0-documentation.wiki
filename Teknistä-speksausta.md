@@ -2,7 +2,7 @@
     - Python?
 - Mobiili-frontend
     - [React Native](https://facebook.github.io/react-native/)/[React](https://facebook.github.io/react/)/[PhoneGap](http://phonegap.com)?
-- Kuljettajapääte
+- Kuljettajapääte-frontend
     - HTML5
 
 
