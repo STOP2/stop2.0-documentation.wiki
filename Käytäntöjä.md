@@ -1,1 +1,1 @@
-- Muuttujat, kommentointi ja git commitit **englanniksi**
+- Muuttujat, luokat, koodin kommentointi ja git commitit **englanniksi**
