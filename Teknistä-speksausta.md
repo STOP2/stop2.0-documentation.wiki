@@ -14,3 +14,4 @@
 
 * [Digitransit API:n dokumentaatio](https://digitransit.fi/en/developers/)
 * [Selaimessa toimiva konsoli GraphQL-kyselyjen testaamiseen](http://dev.hsl.fi/graphql/console/)
+* [STOP 2.0 mainossivu](http://stop20hack.wixsite.com/stop-en)
