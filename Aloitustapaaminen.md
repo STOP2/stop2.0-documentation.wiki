@@ -7,7 +7,7 @@
 - Tarvitsee keksiä tapa estää järjestelmän spämmääminen pysähtymis-pyynnöillä
     - HSL kortteihin liittyvä OAuth-todennus 
 
-    - Google Edistone (proof of presence)
+    - [Google Eddystone](https://github.com/google/eddystone) (proof of presence)
 - HSL alkanut käyttämään Docker-containereita deployauksessa
 - Mobiilikäyttöliittymää voisi tehdä Reittioppaan avoimen lähdekoodin päälle
 - Lähimmät pysäkit haetaan GPS:llä
