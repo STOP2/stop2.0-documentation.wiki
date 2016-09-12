@@ -20,5 +20,10 @@
 ## Commitit
 - muutokset tehdään omiin brancheihin lukuunottamatta bugifixejä ja dokumentaatiota, jotka saa tehdä suoraan masteriin tarvittaessa
 - kun toiminnallisuus on valmis, tehdään pull request ja koodi katselmoidaan ennen sen mergeämistä masteriin
-- yksi commit edustaa yhtä toiminnallisuutta
+- yksi commit edustaa yhtä toiminnallisuutta. Tarkista tekemäsi muutokset git diff -komennolla
+                     git diff
+                     git add -p
+                     git commit -m "message"
+- älä käytä git add -a -komentoa vaan lisää kaikki haluamasi tiedostot yksitellen
+
 
