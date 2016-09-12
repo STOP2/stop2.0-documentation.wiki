@@ -13,8 +13,11 @@
 - Kukaan ei tee committeja suoraan masteriin, vaan kaikki koodi tehdään omiin brancheihin. Branchien nimet liittyy aina johonkin taskiin.
 - uusi branch tehdään komennolla
 
-                      git branch -b "my_new_branch"
+                      git checkout -b "my_new_branch"
 
+- toiseen branchiin siirrytään komennolla
+          
+                      git checkout master
 
 
 ## Commitit
