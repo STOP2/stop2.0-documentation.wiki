@@ -1,2 +1,2 @@
 - [Aloitustapaaminen](Aloitustapaaminen)
-- [2. tapaaminen](2. tapaaminen  13.9.2016)
+- [2. tapaaminen](2. tapaaminen 13.9.2016)
