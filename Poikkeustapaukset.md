@@ -1,1 +1,1 @@
-# Poikkeustapaukset
+* GPS sijainnin tarkkuuden huomioonottaminen, ettei pysäkkilista vaihtele liikaa.
