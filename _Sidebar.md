@@ -4,3 +4,4 @@
 * [Poikkeustapaukset](Poikkeustapaukset)
 * [Käytäntöjä](Käytäntöjä)
 * [JSON-speksausta](JSON-speksausta)
+* [DoD](Definiton of Done)
