@@ -16,3 +16,5 @@
 * [Selaimessa toimiva konsoli GraphQL-kyselyjen testaamiseen](http://dev.hsl.fi/graphql/console/)
 
 * [STOP 2.0 mainossivu](http://stop20hack.wixsite.com/stop-en)
+
+* [paho-mqtt](https://pypi.python.org/pypi/paho-mqtt/1.1)
