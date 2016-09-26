@@ -1,7 +1,7 @@
-. env homma
-requrements.txt
-pythonpath
-coverage
+ - . env homma
+ - requrements.txt
+ - pythonpath
+ - coverage
 
 mosquitto clientti ja subscribe
 
