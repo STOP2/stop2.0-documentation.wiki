@@ -5,12 +5,18 @@ Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa s
 			"stop_code": "3597",
 			"stop_name": "A.I. Virtasen aukio",
 			"schedule": [{                                         #yksittäisen bussin tiedot
-				"direction": 1,
-				"arrival": 0,
-				"destination": "Rautatientori - Koskela",
+				"arrival": 0,                                  #minuutteina
+				"destination": "Rautatientori",
 				"routeId": "HSL:1055",
 				"line": "55",
-				"bus_id": "UGF0dGVybjpIU0w6MTA1NToxOjAx"
+				"vehicle_id": "UGF0dGVybjpIU0w6MTA1NToxOjAx",
+                                "vehicle_type": 0                            
 			}, ...lisää busseja]
      },...lisää pysäkkejä}]
     }
+
+
+vehicle_type:
+0 - ratikka,
+1 - metro,
+3 - bussi
