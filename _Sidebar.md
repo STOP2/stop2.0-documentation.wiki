@@ -5,3 +5,4 @@
 * [Käytäntöjä](Käytäntöjä)
 * [JSON-speksausta](JSON-speksausta)
 * [DoD](Definiton of Done)
+* [Makefile](Makefile)
