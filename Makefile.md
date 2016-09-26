@@ -1,3 +1,8 @@
+. env homma
+requrements.txt
+pythonpath
+coverage
+
 mosquitto clientti ja subscribe
 
 `sudo apt-get install mosquitto-clients`
