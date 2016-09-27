@@ -3,6 +3,6 @@
 * [Teknistä speksausta](Teknistä-speksausta)
 * [Poikkeustapaukset](Poikkeustapaukset)
 * [Käytäntöjä](Käytäntöjä)
-* [JSON-speksausta](JSON-speksausta)
+* [REST-dokumentaatio](Rest-dokumentaatio)
 * [DoD](Definiton of Done)
 * [Makefile](Makefile)
