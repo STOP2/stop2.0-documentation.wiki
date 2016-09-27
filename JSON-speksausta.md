@@ -1,5 +1,11 @@
 Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
 
+vehicle_type:
+0 - ratikka,
+1 - metro,
+3 - bussi,
+4 - lautta
+
     {"stops": [{
 		"stop": {                                                      #pysäkin tiedot
 			"stop_code": "3597",
@@ -16,8 +22,16 @@ Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa s
     }
 
 
-vehicle_type:
-0 - ratikka,
-1 - metro,
-3 - bussi,
-4 - lautta
+
+
+
+
+Backendin viesti kuljettajapäättelle (MQTT):
+
+     {"stop_id": "1234", "request_type": "stop/cancel"}
+
+Käyttäjän pysähtymispyyntö backendille (http-post):
+
+    {"bus_id": "1234", "stop_id": "HSL:1282106", "request_type": "stop/cancel"}
+  
+  
