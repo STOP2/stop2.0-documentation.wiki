@@ -26,3 +26,5 @@
 - **Laur** vastaa siitä, että devausympäristön pystytys löytyy dokumentoituna jokaisen tiimirepon Readme:ssä.
 - **Anton** vastaa wikin siivouksesta.
 - **Heikki** vastaa ensimmäisen retrospektiivin dokumentoinnista wikiin.
+
+![Yleiskuva sprint 1:n retrospektiivistä](https://files.slack.com/files-pri/T28658119-F2JGW8L85/img_20161003_105521.jpg)
