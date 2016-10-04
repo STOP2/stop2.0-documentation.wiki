@@ -1,1 +1,1 @@
-Welcome to the stop2.0-documentation wiki!
+* [STOP 2.0 mainossivu](http://stop20hack.wixsite.com/stop-en)
