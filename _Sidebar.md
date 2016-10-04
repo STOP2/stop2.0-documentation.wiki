@@ -4,6 +4,5 @@
 * [Teknistä speksausta](Teknistä-speksausta)
 * [Poikkeustapaukset](Poikkeustapaukset)
 * [Tiimin käytännöt](Käytäntöjä)
-* [REST-dokumentaatio](Rest-dokumentaatio)
 * [Definition of Done](Definiton of Done)
-* [Makefile](Makefile)
+* [Backend-kohtaiset ohjeet](Backend-ohjeet)
