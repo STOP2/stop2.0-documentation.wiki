@@ -3,7 +3,7 @@
 * [Retrospektiivit](Retrospektiivit)
 * [Teknistä speksausta](Teknistä-speksausta)
 * [Poikkeustapaukset](Poikkeustapaukset)
-* [Käytäntöjä](Käytäntöjä)
+* [Tiimin käytännöt](Käytäntöjä)
 * [REST-dokumentaatio](Rest-dokumentaatio)
 * [Definition of Done](Definiton of Done)
 * [Makefile](Makefile)
