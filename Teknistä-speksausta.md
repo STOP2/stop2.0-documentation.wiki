@@ -9,12 +9,3 @@
 
 * [HSL Tyyliopas](https://www.hsl.fi/tyyliopas)
 * [Reittiopas Beta](https://beta.reittiopas.fi)
-
-* [Reittiopas API:n dokumentaatio](http://developer.reittiopas.fi/pages/en/home.php)
-
-* [Digitransit API:n dokumentaatio](https://digitransit.fi/en/developers/)
-* [Selaimessa toimiva konsoli GraphQL-kyselyjen testaamiseen](http://dev.hsl.fi/graphql/console/)
-
-* [STOP 2.0 mainossivu](http://stop20hack.wixsite.com/stop-en)
-
-* [paho-mqtt](https://pypi.python.org/pypi/paho-mqtt/1.1)
