@@ -7,3 +7,4 @@
 * [Definition of Done](Definiton of Done)
 * [Backend-kohtaiset ohjeet](Backend-ohjeet)
 * [Mobiili-frontend](Mobiili-frontend)
+* [REST dokumentaatio] (REST ja json-speksaus)
