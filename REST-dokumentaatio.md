@@ -18,7 +18,8 @@
 
     {"stops": [{
 		"stop": {                                                      #pysäkin tiedot
-			"stop_code": "3597",
+			"stop_id": "HSL:123454345",
+                        "stop_code": "3597",
 			"stop_name": "A.I. Virtasen aukio",
 			"schedule": [{                                         #yksittäisen bussin tiedot
 				"arrival": 0,                                  #minuutteina
@@ -26,7 +27,8 @@
 				"routeId": "HSL:1055",
 				"line": "55",
 				"vehicle_id": "UGF0dGVybjpIU0w6MTA1NToxOjAx",
-                                "vehicle_type": 3                            
+                                "vehicle_type": 3,  
+                                "trip_id": "34354366547564543"                          
 			}, ...lisää busseja]
      },...lisää pysäkkejä}]
     }
@@ -43,6 +45,6 @@ vehicle_type:
 
 ## Käyttäjän pysähtymispyyntö backendille (http-post):
 
-    {"bus_id": "1234", "stop_id": "HSL:1282106", "request_type": "stop/cancel"}
+    {"trip_id": "12346754334", "stop_id": "HSL:1282106", "request_type": "stop/cancel"}
   
   
