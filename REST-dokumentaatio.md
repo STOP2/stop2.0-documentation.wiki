@@ -13,6 +13,7 @@
      ( POST: /stoprequests/report )
 
 POST-pyyntö osoitteeseen "/stoprequests/report" Ottaa vastaan seuraavan muotoista JSON:ia:
+
     {
 	    trip_id: -,
 	    stop_id: -,
