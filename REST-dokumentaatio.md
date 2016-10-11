@@ -8,17 +8,10 @@
 
      POST: /stoprequests
 
+     POST: /stoprequests/report
+
      ( GET: /stoprequests/{vehicle_id} )
-  
-     ( POST: /stoprequests/report )
-
-POST-pyyntö osoitteeseen "/stoprequests/report" Ottaa vastaan seuraavan muotoista JSON:ia:
-
-    {
-	    trip_id: -,
-	    stop_id: -,
-	    timestamp: -
-     }
+    
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
 
@@ -53,5 +46,9 @@ vehicle_type:
 ## Käyttäjän pysähtymispyyntö backendille (http-post):
 
     {"trip_id": "12346754334", "stop_id": "HSL:1282106", "request_type": "stop/cancel"}
+
+## Kuljettajan raportointipyyntö backendille (http-post):
+
+    {"trip_id": "12346754334", "stop_id": "HSL:1282106"}
   
   
