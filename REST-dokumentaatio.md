@@ -9,8 +9,8 @@
      POST: /stoprequests
 
      ( GET: /stoprequests/{vehicle_id} )
-
-
+  
+     ( POST: /stoprequests/report )
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
 
