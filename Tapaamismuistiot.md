@@ -1,3 +1,4 @@
 - [Aloitustapaaminen](Aloitustapaaminen)
 - [2. tapaaminen](2. tapaaminen 13.9.2016)
 - [3. tapaaminen](3. tapaaminen 27.9.2016)
+- [4. tapaaminen](4. tapaaminen 11.10.2016)
