@@ -1,4 +1,5 @@
 * [Tuntikirjanpito](https://docs.google.com/spreadsheets/d/1-Nn770mdNhbu7dDYhpbGtKDhzFsiA8Lo8p4KO5YJKqE/edit#gid=0)
+* [Backlog-statistiikka](https://docs.google.com/spreadsheets/d/1jHI87n_nSZLTU0rxC34o96Sj-Zp7TIXl__pFliLk0_c/edit#gid=0)
 * [Tapaamismuistiot](Tapaamismuistiot)
 * [Retrospektiivit](Retrospektiivit)
 * [Teknistä speksausta](Teknistä-speksausta)
