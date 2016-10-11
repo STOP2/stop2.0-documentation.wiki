@@ -12,6 +12,13 @@
   
      ( POST: /stoprequests/report )
 
+POST-pyyntö osoitteeseen "/stoprequests/report" Ottaa vastaan seuraavan muotoista JSON:ia:
+    {
+	    trip_id: -,
+	    stop_id: -,
+	    timestamp: -
+     }
+
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
 
 
