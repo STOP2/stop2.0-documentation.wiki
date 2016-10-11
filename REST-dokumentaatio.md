@@ -32,9 +32,8 @@ POST-pyyntö osoitteeseen "/stoprequests/report" Ottaa vastaan seuraavan muotois
 			"schedule": [{                                         #yksittäisen bussin tiedot
 				"arrival": 0,                                  #minuutteina
 				"destination": "Rautatientori",
-				"routeId": "HSL:1055",
+				"route_id": "HSL:1055",
 				"line": "55",
-				"vehicle_id": "UGF0dGVybjpIU0w6MTA1NToxOjAx",
                                 "vehicle_type": 3,  
                                 "trip_id": "34354366547564543"                          
 			}, ...lisää busseja]
