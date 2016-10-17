@@ -45,7 +45,13 @@ vehicle_type:
 
 ## Backendin viesti kuljettajapäättelle (MQTT):
 
-     {"stop_id": "1234", "request_type": "stop/cancel"}
+     {
+          stop_ids: [
+               "HSL:1282106": {
+                    passengers: 1
+               }
+          ]
+     }
 
 ## Käyttäjän pysähtymispyyntö backendille (http-post):
 
