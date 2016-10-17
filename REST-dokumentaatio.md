@@ -11,6 +11,10 @@
      POST: /stoprequests/report
 
      ( GET: /stoprequests/{vehicle_id} )
+
+     ../liststops
+
+     GET: /liststops?trip_id=HSL:1059_20161003_To_1_2100
     
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
