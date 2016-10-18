@@ -46,10 +46,10 @@ vehicle_type:
 ## Backendin viesti kuljettajapäättelle (MQTT):
 
      {
-          stop_ids: [
+          "stop_ids": [
                {
-                    id: "HSL:1282106",
-                    passengers: 1
+                    "id": "HSL:1282106",
+                    "passengers": 1
                }
           ]
      }
