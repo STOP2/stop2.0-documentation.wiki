@@ -12,9 +12,9 @@
 
      ( GET: /stoprequests/{vehicle_id} )
 
-     ../liststops
+     ../routes
 
-     GET: /liststops?trip_id=HSL:1059_20161003_To_1_2100
+     GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156&stop=HSL:4810501
     
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
