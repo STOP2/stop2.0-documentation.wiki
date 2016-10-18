@@ -47,7 +47,8 @@ vehicle_type:
 
      {
           stop_ids: [
-               "HSL:1282106": {
+               {
+                    id: "HSL:1282106",
                     passengers: 1
                }
           ]
