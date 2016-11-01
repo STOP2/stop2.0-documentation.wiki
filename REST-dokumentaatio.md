@@ -8,11 +8,11 @@
 
      POST: /stoprequests
 
+     GET: /stoprequests/{request_id}
+
      POST: /stoprequests/cancel?request_id
 
      POST: /stoprequests/report
-
-     GET: /stoprequests/{request_id}
 
      ../routes
 
