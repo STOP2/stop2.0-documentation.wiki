@@ -58,7 +58,11 @@ vehicle_type:
 
 ## Käyttäjän pysähtymispyyntö backendille (http-post):
 
-    {"trip_id": "12346754334", "stop_id": "HSL:1282106"}
+    {
+       "trip_id": "12346754334",
+       "stop_id": "HSL:1282106",
+       "device_id": "123123"
+    }
 
     Vastaus:
 
