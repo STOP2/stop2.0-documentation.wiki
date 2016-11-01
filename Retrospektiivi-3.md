@@ -13,3 +13,5 @@ Sprintin viimeisenä päivänä kaikkien on toivottu tarkistavan omat taskiinsa 
 Kokous/yhteistyö VTT:n kanssa ei ole edennyt mihinkään. Lisäksi on toivottu aktiivisuutta demoissa.
 
 ### Vastuuhenkilöt
+iOS-master on Jan.
+Milla on scrum-master.
