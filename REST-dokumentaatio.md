@@ -8,7 +8,7 @@
 
      POST: /stoprequests
 
-     GET: /stoprequests/{request_id}
+     GET: /stoprequests?request_id:123
 
      POST: /stoprequests/cancel?request_id
 
