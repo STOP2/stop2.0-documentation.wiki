@@ -1,6 +1,6 @@
 ## STOP2.0 REST API
 
-     ../stops/
+     ../stops
 
      GET: /stops?lat=60.203978&lon=24.9633573
 
@@ -10,7 +10,7 @@
 
      POST: /stoprequests/report
 
-     ( GET: /stoprequests/{vehicle_id} )
+     GET: /stoprequests/{request_id}
 
      ../routes
 
