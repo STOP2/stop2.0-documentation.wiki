@@ -2,7 +2,7 @@
 
      ../stops
 
-     GET: /stops?lat=60.203978&lon=24.9633573
+     GET: /stops?lat=60.203978&lon=24.9633573 (&rad=500)
 
      ../stoprequests
 
