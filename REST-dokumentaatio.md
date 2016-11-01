@@ -16,7 +16,7 @@
 
      ../routes
 
-     GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156&stop_code=V0811
+     GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156&stop_id=HSL:123910923
     
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
@@ -59,7 +59,7 @@ vehicle_type:
 ## Käyttäjän pysähtymispyyntö backendille (http-post):
 
     {
-       "trip_id": "12346754334",
+       "trip_id": "HSL:12346754334",
        "stop_id": "HSL:1282106",
        "device_id": "123123"
     }
