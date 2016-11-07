@@ -28,6 +28,7 @@
 			"stop_id": "HSL:123454345",
                         "stop_code": "3597",
 			"stop_name": "A.I. Virtasen aukio",
+                        "distance": 79
 			"schedule": [{                                         #yksittäisen bussin tiedot
 				"arrival": 0,                                  #minuutteina
 				"destination": "Rautatientori",
