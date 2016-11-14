@@ -62,7 +62,8 @@ vehicle_type:
     {
        "trip_id": "HSL:12346754334",
        "stop_id": "HSL:1282106",
-       "device_id": "123123"
+       "device_id": "123123",
+       "push_notification": false # Halutaanko push notification, vapaaehtoinen, oletuksena true
     }
 
     Vastaus:
