@@ -16,7 +16,7 @@
 
      ../routes
 
-     GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156&stop_id=HSL:123910923&current=true/false
+     GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156 (&stop_id=HSL:123910923)
     
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
