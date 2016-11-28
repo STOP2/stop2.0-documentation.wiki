@@ -4,6 +4,8 @@
 
      GET: /stops?lat=60.203978&lon=24.9633573 (&rad=500)
 
+     GET: /stops/beacons?major=1234&minor=1234
+
      ../stoprequests
 
      POST: /stoprequests
