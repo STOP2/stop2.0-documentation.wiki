@@ -20,7 +20,16 @@
 
      GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156 (&stop_id=HSL:123910923)
 
-    ../beacons?major=234345&minor=3423435
+    ../buses
+    POST: /buses/beacons
+
+'''
+{busbeacons: [
+              {"major": 1234, 
+               "minor": 4321}
+             ]
+}
+'''
     
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
