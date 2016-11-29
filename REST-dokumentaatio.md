@@ -23,14 +23,21 @@
     ../buses
     POST: /buses/beacons
 
-
-    {busbeacons: [
-                  {"major": 1234, 
-                   "minor": 4321}
+send:
+    {"busbeacons": [
+                    {"major": 1234, 
+                    "minor": 4321}
                  ]
     }
 
-    
+return:
+    {"buses": [
+               {"major": 1234,
+                "minor": 6342,
+                "number": 54,
+                "trip_id": 593745987439}
+              ]
+    }
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
 
