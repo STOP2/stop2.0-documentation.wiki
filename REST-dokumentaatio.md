@@ -24,6 +24,7 @@
     POST: /buses/beacons
 
 send:
+
     {"busbeacons": [
                     {"major": 1234, 
                     "minor": 4321}
@@ -31,6 +32,7 @@ send:
     }
 
 return:
+
     {"buses": [
                {"major": 1234,
                 "minor": 6342,
