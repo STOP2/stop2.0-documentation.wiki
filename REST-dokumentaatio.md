@@ -23,13 +23,13 @@
     ../buses
     POST: /buses/beacons
 
-'''
-{busbeacons: [
-              {"major": 1234, 
-               "minor": 4321}
-             ]
-}
-'''
+
+    {busbeacons: [
+                  {"major": 1234, 
+                   "minor": 4321}
+                 ]
+    }
+
     
 
 ## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
