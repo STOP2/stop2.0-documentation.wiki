@@ -4,3 +4,4 @@
 - [4. tapaaminen](4. tapaaminen 11.10.2016)
 - [5. tapaaminen](5. tapaaminen 1.11.2016)
 - [6. tapaaminen](6. tapaaminen 15.11.2016)
+- [7. tapaaminen](7. tapaaminen 29.11.2016)
