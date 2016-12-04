@@ -66,3 +66,34 @@ Returns a list of stops on the trips route. If a stop id is given only informati
 	- `beacons, array` of major and minor string pairs
 
 Returns a list of vehicles found with the beacon values.
+
+## Examples
+
+`GET: http://stop20.herokuapp.com/stops?lat=60.19350&lon=24.90646&rad=200`
+
+```
+{
+  "stops": [
+    {
+      "stop": {
+        "distance": 6,
+        "schedule": [
+          {
+            "arrival": 5,
+            "destination": "Pikku Huopalahti",
+            "line": "10",
+            "route_id": "HSL:1010",
+            "trip_id": "HSL:1010_20161031_Su_1_1849",
+            "vehicle_type": 0
+          },
+          ...
+        ],
+        "stop_code": "0135",
+        "stop_id": "HSL:1180439",
+        "stop_name": "Jalavatie"
+      }
+    },
+    ...
+  ]
+}
+```
