@@ -67,6 +67,21 @@ Returns a list of stops on the trips route. If a stop id is given only informati
 
 Returns a list of vehicles found with the beacon values.
 
+### Exceptions
+
+If there's something wrong about your request you should get a response that tells you more about it:
+
+```
+{
+    "error": "descriptive message"
+}
+```
+
+If your request or our code is very wrong you will get some default Heroku internal server error response
+```
+< some html />
+```
+
 ## Examples
 
 **GET**: `http://stop20.herokuapp.com/stops?lat=60.19350&lon=24.90646&rad=200`
