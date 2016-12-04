@@ -1,100 +1,61 @@
-## STOP2.0 REST API
-
-     ../stops
-
-     GET: /stops?lat=60.203978&lon=24.9633573 (&rad=500)
-
-     GET: /stops/beacons?major=1234&minor=1234
-
-     ../stoprequests
-
-     POST: /stoprequests
-
-     GET: /stoprequests?request_id:123
-
-     POST: /stoprequests/cancel?request_id
-
-     POST: /stoprequests/report
-
-     ../routes
-
-     GET: /routes?trip_id=HSL:3001K_20161003_Ma_1_1156 (&stop_id=HSL:123910923)
-
-    ../buses
-    POST: /buses/beacons
-
-send:
-
-    {"busbeacons": [
-                    {"major": 1234, 
-                    "minor": 4321}
-                 ]
-    }
-
-return:
-
-    {"buses": [
-               {"major": 1234,
-                "minor": 6342,
-                "number": 54,
-                "trip_id": 593745987439}
-              ]
-    }
-
-## Kyselyt osoitteeseen 'http://stop20.herokuapp.com/stops?lon=x&lat=y' palauttaa seuraavan muotoisen JSON-tiedoston:
+# STOP 2.0 WEB API
 
 
+Served currently in two different addresses:
 
-    {"stops": [{
-		"stop": {                                                      #pysäkin tiedot
-			"stop_id": "HSL:123454345",
-                        "stop_code": "3597",
-			"stop_name": "A.I. Virtasen aukio",
-                        "distance": 79
-			"schedule": [{                                         #yksittäisen bussin tiedot
-				"arrival": 0,                                  #minuutteina
-				"destination": "Rautatientori",
-				"route_id": "HSL:1055",
-				"line": "55",
-                                "vehicle_type": 3,  
-                                "trip_id": "34354366547564543",
-                                "supportsStopRequests": False
-			}, ...lisää busseja]
-     },...lisää pysäkkejä}]
-    }
+"Test" server (used by the mobile production apps):
+http://stop20.herokuapp.com
 
-vehicle_type:
-0 - ratikka,
-1 - metro,
-3 - bussi,
-4 - lautta
+Server intended for front end development:
+http://stop20-dev.herokuapp.com
 
-## Backendin viesti kuljettajapäättelle (MQTT):
 
-     {
-          "stop_ids": [
-               {
-                    "id": "HSL:1282106",
-                    "passengers": 1
-               }
-          ]
-     }
+## Overview
 
-## Käyttäjän pysähtymispyyntö backendille (http-post):
+`GET: /stops`
+query parameter: `lat, integer`
+query parameter: `lon, integer`
+query parameter: `rad, integer` OPTIONAL (default 160)
 
-    {
-       "trip_id": "HSL:12346754334",
-       "stop_id": "HSL:1282106",
-       "device_id": "123123",
-       "push_notification": false # Halutaanko push notification, vapaaehtoinen, oletuksena true
-    }
+Returns list of stops (max. 5) within coordinates and the vehicles that stop there (max. 30min).
 
-    Vastaus:
 
-    {"request_id": 1234567}
+`GET: /stops/beacons`
+query parameter: `major, integer`
+query parameter: `minor, integer`
 
-## Kuljettajan raportointipyyntö backendille (http-post):
+Returns list of stops (max. 5) within radius of the specific beacon and the vehicles that stop there (max. 30min).
 
-    {"trip_id": "12346754334", "stop_id": "HSL:1282106"}
-  
-  
+
+`POST: /stoprequests`
+body format: JSON
+fields: `trip_id, string`, `stop_id, string`, `device_id, string` OPTIONAL, `push_notification, boolean` OPTIONAL (default: true)
+
+Make a stop request at given stop for given trip. Optionally (for mobile users) add device id to receive a push notification when the vehicle is close to arriving at the stop. Returns an id for the request (needed for canceling).
+
+
+`POST: /stoprequests/cancel`
+query parameter: `request_id, integer`
+
+Cancel given request.
+
+
+`POST: /stoprequests/report`
+body format: JSON
+fields: `trip_id, string`, `stop_id, string`
+
+For vehicle drivers to report when no one leaves or boards the vehicle even though there were stop requests.
+
+
+`GET: /routes`
+query parameter: `trip_id, string`
+query parameter: `stop_id, string` OPTIONAL
+
+Returns a list of stops on the trips route. If a stop id is given only information regarding that specific stop is returned.
+
+
+`POST: /vehicles/beacons`
+body format: JSON
+fields: `beacons, array` of major and minor string pairs
+
+Returns a list of vehicles found with the beacon values.
