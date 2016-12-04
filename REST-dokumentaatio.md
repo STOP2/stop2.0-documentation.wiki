@@ -29,7 +29,11 @@ Returns list of stops (max. 5) within radius of the specific beacon and the vehi
 
 `POST: /stoprequests`
 - body format: JSON
-- fields: `trip_id, string`, `stop_id, string`, `device_id, string` OPTIONAL, `push_notification, boolean` OPTIONAL (default: true)
+- fields: 
+	- `trip_id, string` 
+	- `stop_id, string`
+	- `device_id, string` OPTIONAL
+	- `push_notification, boolean` OPTIONAL (default: true)
 
 Make a stop request at given stop for given trip. Optionally (for mobile users) add device id to receive a push notification when the vehicle is close to arriving at the stop. Returns an id for the request (needed for canceling).
 
@@ -42,7 +46,9 @@ Cancel given request.
 
 `POST: /stoprequests/report`
 - body format: JSON
-- fields: `trip_id, string`, `stop_id, string`
+- fields: 
+	- `trip_id, string`
+	- `stop_id, string`
 
 For vehicle drivers to report when no one leaves or boards the vehicle even though there were stop requests.
 
@@ -56,6 +62,7 @@ Returns a list of stops on the trips route. If a stop id is given only informati
 
 `POST: /vehicles/beacons`
 - body format: JSON
-- fields: `beacons, array` of major and minor string pairs
+- fields: 
+	- `beacons, array` of major and minor string pairs
 
 Returns a list of vehicles found with the beacon values.
