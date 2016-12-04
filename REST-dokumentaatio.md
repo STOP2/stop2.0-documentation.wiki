@@ -57,7 +57,8 @@ return:
 				"route_id": "HSL:1055",
 				"line": "55",
                                 "vehicle_type": 3,  
-                                "trip_id": "34354366547564543"                          
+                                "trip_id": "34354366547564543",
+                                "supportsStopRequests": False
 			}, ...lisää busseja]
      },...lisää pysäkkejä}]
     }
