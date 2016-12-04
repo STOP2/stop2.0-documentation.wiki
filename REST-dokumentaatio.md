@@ -13,49 +13,49 @@ http://stop20-dev.herokuapp.com
 ## Overview
 
 `GET: /stops`
-query parameter: `lat, integer`
-query parameter: `lon, integer`
-query parameter: `rad, integer` OPTIONAL (default 160)
+- query parameter: `lat, integer`
+- query parameter: `lon, integer`
+- query parameter: `rad, integer` OPTIONAL (default 160)
 
 Returns list of stops (max. 5) within coordinates and the vehicles that stop there (max. 30min).
 
 
 `GET: /stops/beacons`
-query parameter: `major, integer`
-query parameter: `minor, integer`
+- query parameter: `major, integer`
+- query parameter: `minor, integer`
 
 Returns list of stops (max. 5) within radius of the specific beacon and the vehicles that stop there (max. 30min).
 
 
 `POST: /stoprequests`
-body format: JSON
-fields: `trip_id, string`, `stop_id, string`, `device_id, string` OPTIONAL, `push_notification, boolean` OPTIONAL (default: true)
+- body format: JSON
+- fields: `trip_id, string`, `stop_id, string`, `device_id, string` OPTIONAL, `push_notification, boolean` OPTIONAL (default: true)
 
 Make a stop request at given stop for given trip. Optionally (for mobile users) add device id to receive a push notification when the vehicle is close to arriving at the stop. Returns an id for the request (needed for canceling).
 
 
 `POST: /stoprequests/cancel`
-query parameter: `request_id, integer`
+- query parameter: `request_id, integer`
 
 Cancel given request.
 
 
 `POST: /stoprequests/report`
-body format: JSON
-fields: `trip_id, string`, `stop_id, string`
+- body format: JSON
+- fields: `trip_id, string`, `stop_id, string`
 
 For vehicle drivers to report when no one leaves or boards the vehicle even though there were stop requests.
 
 
 `GET: /routes`
-query parameter: `trip_id, string`
-query parameter: `stop_id, string` OPTIONAL
+- query parameter: `trip_id, string`
+- query parameter: `stop_id, string` OPTIONAL
 
 Returns a list of stops on the trips route. If a stop id is given only information regarding that specific stop is returned.
 
 
 `POST: /vehicles/beacons`
-body format: JSON
-fields: `beacons, array` of major and minor string pairs
+- body format: JSON
+- fields: `beacons, array` of major and minor string pairs
 
 Returns a list of vehicles found with the beacon values.
