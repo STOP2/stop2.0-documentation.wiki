@@ -77,7 +77,7 @@ If there's something wrong about your request you should get a response that tel
 }
 ```
 
-If your request or our code is very wrong you will get some default Heroku internal server error response
+If your request or our code is very wrong you will get some default Heroku internal server error response:
 ```
 < some html />
 ```
