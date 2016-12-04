@@ -71,6 +71,7 @@ Returns a list of vehicles found with the beacon values.
 
 `GET: http://stop20.herokuapp.com/stops?lat=60.19350&lon=24.90646&rad=200`
 
+Response:
 ```
 {
   "stops": [
@@ -97,3 +98,73 @@ Returns a list of vehicles found with the beacon values.
   ]
 }
 ```
+
+`GET: http://stop20.herokuapp.com/stops/beacons?major=10&minor=10`
+
+Response:
+```
+{
+  "stops": [
+    {
+      "stop": {
+        "distance": 6,
+        "schedule": [
+          {
+            "arrival": 11,
+            "destination": "Pikku Huopalahti",
+            "line": "10",
+            "route_id": "HSL:1010",
+            "trip_id": "HSL:1010_20161031_Su_1_1901",
+            "vehicle_type": 0
+          },
+          ...
+        ],
+        "stop_code": "0135",
+        "stop_id": "HSL:1180439",
+        "stop_name": "Jalavatie"
+      }
+    },
+    ...
+  ]
+}
+```
+
+`POST: http://stop20.herokuapp.com/stoprequests`
+
+```
+{
+	"trip_id": "HSL:1010_20161031_Su_1_1901",
+	"stop_id": "HSL:1180439",
+	"device_id": "e8goxp95Rjw:APA91bFP49-bAzXbw_mfgrEc7wQ6-yKva2DDgJMnSz-mSiIOfylGjylnoiszi-Av2e09JJgj5Q9ucMUINJy7zs291zi7m6NfT8Eic6CX2iug-Uixt-kt-qSQYmuy5sadfkNjnsj"
+}
+```
+
+Response:
+```
+{
+  "request_id": 9
+}
+```
+
+`POST: http://stop20.herokuapp.com/stoprequests/cancel?request_id=9`
+
+Response: empty body if it succeeds
+
+`GET: http://stop20.herokuapp.com/routes?trip_id=HSL:1010_20161031_Su_1_1901`
+
+Response:
+```
+{
+  "stops": [
+    {
+      "arrives_in": -11,
+      "stop_code": "0708",
+      "stop_id": "HSL:1070425",
+      "stop_name": "Tarkk´ampujankatu"
+    },
+    ...
+  ]
+}
+```
+
+`POST: http://stop20.herokuapp.com/vehicles/beacons`
