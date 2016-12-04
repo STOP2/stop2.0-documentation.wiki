@@ -168,3 +168,5 @@ Response:
 ```
 
 **POST**: `http://stop20.herokuapp.com/vehicles/beacons`
+
+Response: ...
