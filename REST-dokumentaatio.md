@@ -69,7 +69,7 @@ Returns a list of vehicles found with the beacon values.
 
 ## Examples
 
-`GET: http://stop20.herokuapp.com/stops?lat=60.19350&lon=24.90646&rad=200`
+**GET**: `http://stop20.herokuapp.com/stops?lat=60.19350&lon=24.90646&rad=200`
 
 Response:
 ```
@@ -99,7 +99,7 @@ Response:
 }
 ```
 
-`GET: http://stop20.herokuapp.com/stops/beacons?major=10&minor=10`
+**GET**: `http://stop20.herokuapp.com/stops/beacons?major=10&minor=10`
 
 Response:
 ```
@@ -129,7 +129,7 @@ Response:
 }
 ```
 
-`POST: http://stop20.herokuapp.com/stoprequests`
+**POST**: `http://stop20.herokuapp.com/stoprequests`
 
 ```
 {
@@ -146,11 +146,11 @@ Response:
 }
 ```
 
-`POST: http://stop20.herokuapp.com/stoprequests/cancel?request_id=9`
+**POST**: `http://stop20.herokuapp.com/stoprequests/cancel?request_id=9`
 
 Response: empty body if it succeeds
 
-`GET: http://stop20.herokuapp.com/routes?trip_id=HSL:1010_20161031_Su_1_1901`
+**GET**: `http://stop20.herokuapp.com/routes?trip_id=HSL:1010_20161031_Su_1_1901`
 
 Response:
 ```
@@ -167,4 +167,4 @@ Response:
 }
 ```
 
-`POST: http://stop20.herokuapp.com/vehicles/beacons`
+**POST**: `http://stop20.herokuapp.com/vehicles/beacons`
