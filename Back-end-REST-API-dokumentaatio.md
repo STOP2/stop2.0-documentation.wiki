@@ -188,12 +188,30 @@ Response:
 {
     "beacons": [
         {
-            "major": 100,
-            "minor": 100
+            "major": "100",
+            "minor": "100"
         },
         ...
     ]
 }
 ```
 
-Response: ...
+Response:
+```
+{
+    "vehicles": [
+        {
+            "major":"1111",
+            "minor":"2222",
+            "trip_id":"HSL:1010_20161031_Su_1_1901",
+            "line":"10",
+            "direction":"1"
+        },
+        {
+            "major":"1234",
+            "minor":"5678",
+            "error":"No realtime data from the bus"
+        }
+    ]
+}
+```
