@@ -1,4 +1,4 @@
-This document is meant for people who want to get full picture of STOP 2.0 Architecture.
+This document is intented for people who want to get full picture of STOP 2.0 Architecture.
 
 # Table of Contents
  - [1. Architecture diagram](#Architecture diagram)
