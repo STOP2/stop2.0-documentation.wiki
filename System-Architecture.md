@@ -18,7 +18,7 @@ The arrows represent the transferred data and information flow.
 
 ## Backend
 
-The server component includes a Python Flask server providing REST application interface and PostgreSQL database.
+The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and database are wrapped in individual Docker containers.
 
 ## Traveller Client
 
