@@ -1,4 +1,4 @@
-This document is intended for people who want to get full picture of STOP 2.0 Architecture.
+This document is intended for people who want to get full picture of STOP 2.0 Architecture. Software is documented in the code and tests.
 
 # Table of Contents
  - [1. Architecture diagram](#Architecture diagram)
