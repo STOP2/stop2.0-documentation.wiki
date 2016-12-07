@@ -5,10 +5,10 @@ The main purpose of the STOP 2.0 is to allow the traveler to stop the desired bu
 This document is intended for people who want to get full picture of STOP 2.0 Architecture. Software is documented in the code and tests.
 
 # Table of Contents
- - [1. Architecture diagram](##Architecture diagram)
- - [2. Backend](##Backend)
- - [3. Traveller Client](##Traveller Client)
- - [4. Driver Client](##Driver Client)
+ - [1. Architecture diagram](#Architecture diagram)
+ - [2. Backend](#Backend)
+ - [3. Traveller Client](#Traveller Client)
+ - [4. Driver Client](#Driver Client)
 
 ## Architecture diagram
 
