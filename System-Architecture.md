@@ -1,4 +1,4 @@
-# introduction to STOP 2.0
+# Introduction to STOP 2.0
 
 The main purpose of the STOP 2.0 is to allow the traveler to stop the desired bus in advance. The application uses GPS and small iBeacon Bluetooth transmitters for location. If the bus doesn't have the needed infrastructure, the application can be used as only a notifier whether a person should leave/get on a bus.
 
@@ -18,7 +18,7 @@ The arrows represent the transferred data and information flow.
 
 ## Backend
 
-
+The server component includes a Python Flask server providing REST application interface and PostgreSQL database.
 
 ## Traveller Client
 
