@@ -86,37 +86,7 @@ Currently there are no connections between tables. In the future when the user h
 	│   └── redux-mock-store.js
 	├── node_modules
 	│   ├── babel-eslint
-	│   ├── babel-jest
-	│   ├── babel-polyfill
-	│   ├── babel-preset-react-native
-	│   ├── base64-js
-	│   ├── buffer
-	│   ├── deep-diff
-	│   ├── eslint
-	│   ├── eslint-plugin-react
-	│   ├── eslint-plugin-react-native
-	│   ├── ieee754
-	│   ├── isarray
-	│   ├── jest
-	│   ├── jest-react-native
-	│   ├── react
-	│   ├── react-native
-	│   ├── react-native-android-permissions
-	│   ├── react-native-awesome-button
-	│   ├── react-native-beacons-android
-	│   ├── react-native-bluetooth-serial
-	│   ├── react-native-fcm
-	│   ├── react-native-intent
-	│   ├── react-native-localization
-	│   ├── react-native-router-flux
-	│   ├── react-native-slide-button
-	│   ├── react-redux
-	│   ├── react-test-renderer
-	│   ├── redux
-	│   ├── redux-logger
-	│   ├── redux-mock-store
-	│   ├── redux-thunk
-	│   └── whatwg-fetch
+	.....
 	├── package.json				#dependencies and jest configs
 	├── README.md
 	└── secrets.tar.enc
