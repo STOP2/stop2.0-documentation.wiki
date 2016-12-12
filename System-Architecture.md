@@ -93,7 +93,7 @@ The front end code follows the react-native design patterns, flow and Redux para
 		│   ├── keystores
 		│   ├── local.properties
 		│   └── settings.gradle
-		├── app						#this is were most of the code is
+		├── app						#this is where most of the code is
 		│   ├── actions
 		│   ├── components
 		│   ├── config
@@ -130,6 +130,12 @@ The front end code follows the react-native design patterns, flow and Redux para
 		├── README.md
 		└── secrets.tar.enc
 
-## Driver Client
+##4. Driver Client
 
-blaabaa
+###4.1. Used technologies
+
+The driver client is implemented twice. Both are individual components and does not relate to each other.
+
+ - Browser application implemented with JavaScript
+ - Raspberry Pi component implemented with Python
+
