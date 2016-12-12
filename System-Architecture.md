@@ -30,7 +30,7 @@ The server component includes a Python Flask server providing REST application i
 Full list of requirements can be found from [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
 
 ###2.2. Database
-<img src="https://docs.google.com/drawings/d/1t3sFH_hoKAl8SAxDlfzHZqSotQXrpCo1dqhTFCB-E_4/pub?w=304&amp;h=251">
+<img src="https://docs.google.com/drawings/d/1t3sFH_hoKAl8SAxDlfzHZqSotQXrpCo1dqhTFCB-E_4/pub?w=609&amp;h=501">
 ## Traveller Client
 
 blaabaa
