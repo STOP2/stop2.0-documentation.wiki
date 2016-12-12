@@ -35,6 +35,7 @@ Full list of requirements can be found from [requirements.txt](https://github.co
 ###2.2. Database
 ####Tables
 <img src="https://docs.google.com/drawings/d/1t3sFH_hoKAl8SAxDlfzHZqSotQXrpCo1dqhTFCB-E_4/pub?w=609&amp;h=501">
+
 Currently there are no connections between tables. In the future when the user have to authenticate with Yle Tunnus, there should be "User" table and connection from there to Request table.
 
 ###2.3. Structure
