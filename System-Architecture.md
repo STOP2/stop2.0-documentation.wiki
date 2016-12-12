@@ -40,86 +40,86 @@ Currently there are no connections between tables. In the future when the user h
 
 ###3.2. Structrure
 
-'''
-├── android
-│   ├── android.iml
-│   ├── app
-│   ├── build
-│   ├── build.gradle
-│   ├── gradle
-│   ├── gradle.properties
-│   ├── gradlew
-│   ├── gradlew.bat
-│   ├── keystores
-│   ├── local.properties
-│   └── settings.gradle
-├── app
-│   ├── actions
-│   ├── components
-│   ├── config
-│   ├── containers
-│   ├── pages
-│   ├── reducers
-│   ├── resources
-│   ├── store
-│   └── styles
-├── assets
-│   ├── gotham-rounded-book.otf
-│   └── gotham-rounded-medium.otf
-├── config
-│   └── jest
-├── coverage
-│   ├── clover.xml
-│   ├── coverage-final.json
-│   ├── lcov.info
-│   └── lcov-report
-├── index.android.js
-├── index.ios.js
-├── ios
-│   ├── Stop2TravellerClient
-│   ├── Stop2TravellerClientTests
-│   └── Stop2TravellerClient.xcodeproj
-├── LICENSE
-├── __mocks__
-│   ├── react-native-localization.js
-│   └── redux-mock-store.js
-├── node_modules
-│   ├── babel-eslint
-│   ├── babel-jest
-│   ├── babel-polyfill
-│   ├── babel-preset-react-native
-│   ├── base64-js
-│   ├── buffer
-│   ├── deep-diff
-│   ├── eslint
-│   ├── eslint-plugin-react
-│   ├── eslint-plugin-react-native
-│   ├── ieee754
-│   ├── isarray
-│   ├── jest
-│   ├── jest-react-native
-│   ├── react
-│   ├── react-native
-│   ├── react-native-android-permissions
-│   ├── react-native-awesome-button
-│   ├── react-native-beacons-android
-│   ├── react-native-bluetooth-serial
-│   ├── react-native-fcm
-│   ├── react-native-intent
-│   ├── react-native-localization
-│   ├── react-native-router-flux
-│   ├── react-native-slide-button
-│   ├── react-redux
-│   ├── react-test-renderer
-│   ├── redux
-│   ├── redux-logger
-│   ├── redux-mock-store
-│   ├── redux-thunk
-│   └── whatwg-fetch
-├── package.json
-├── README.md
-└── secrets.tar.enc
-'''
+
+	├── android
+	│   ├── android.iml
+	│   ├── app
+	│   ├── build
+	│   ├── build.gradle
+	│   ├── gradle
+	│   ├── gradle.properties
+	│   ├── gradlew
+	│   ├── gradlew.bat
+	│   ├── keystores
+	│   ├── local.properties
+	│   └── settings.gradle
+	├── app
+	│   ├── actions
+	│   ├── components
+	│   ├── config
+	│   ├── containers
+	│   ├── pages
+	│   ├── reducers
+	│   ├── resources
+	│   ├── store
+	│   └── styles
+	├── assets
+	│   ├── gotham-rounded-book.otf
+	│   └── gotham-rounded-medium.otf
+	├── config
+	│   └── jest
+	├── coverage
+	│   ├── clover.xml
+	│   ├── coverage-final.json
+	│   ├── lcov.info
+	│   └── lcov-report
+	├── index.android.js
+	├── index.ios.js
+	├── ios
+	│   ├── Stop2TravellerClient
+	│   ├── Stop2TravellerClientTests
+	│   └── Stop2TravellerClient.xcodeproj
+	├── LICENSE
+	├── __mocks__
+	│   ├── react-native-localization.js
+	│   └── redux-mock-store.js
+	├── node_modules
+	│   ├── babel-eslint
+	│   ├── babel-jest
+	│   ├── babel-polyfill
+	│   ├── babel-preset-react-native
+	│   ├── base64-js
+	│   ├── buffer
+	│   ├── deep-diff
+	│   ├── eslint
+	│   ├── eslint-plugin-react
+	│   ├── eslint-plugin-react-native
+	│   ├── ieee754
+	│   ├── isarray
+	│   ├── jest
+	│   ├── jest-react-native
+	│   ├── react
+	│   ├── react-native
+	│   ├── react-native-android-permissions
+	│   ├── react-native-awesome-button
+	│   ├── react-native-beacons-android
+	│   ├── react-native-bluetooth-serial
+	│   ├── react-native-fcm
+	│   ├── react-native-intent
+	│   ├── react-native-localization
+	│   ├── react-native-router-flux
+	│   ├── react-native-slide-button
+	│   ├── react-redux
+	│   ├── react-test-renderer
+	│   ├── redux
+	│   ├── redux-logger
+	│   ├── redux-mock-store
+	│   ├── redux-thunk
+	│   └── whatwg-fetch
+	├── package.json
+	├── README.md
+	└── secrets.tar.enc
+
 
 ## Driver Client
 
