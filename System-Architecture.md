@@ -42,8 +42,7 @@ Currently there are no connections between tables. In the future when the user h
 
 
 
-
-	├── android				#android-spesific files
+	├── android					#android-spesific files
 	│   ├── android.iml
 	│   ├── app
 	│   ├── build
@@ -55,7 +54,7 @@ Currently there are no connections between tables. In the future when the user h
 	│   ├── keystores
 	│   ├── local.properties
 	│   └── settings.gradle
-	├── app					#this is were most of the code is
+	├── app						#this is were most of the code is
 	│   ├── actions
 	│   ├── components
 	│   ├── config
@@ -65,23 +64,23 @@ Currently there are no connections between tables. In the future when the user h
 	│   ├── resources
 	│   ├── store
 	│   └── styles
-	├── assets				#fonts
+	├── assets					#fonts
 	│   ├── gotham-rounded-book.otf
 	│   └── gotham-rounded-medium.otf
 	├── config
 	│   └── jest
-	├── coverage				#test coverage
+	├── coverage					#test coverage
 	│   ├── clover.xml
 	│   ├── coverage-final.json
 	│   ├── lcov.info
 	│   └── lcov-report
 	├── index.android.js
 	├── index.ios.js
-	├── ios					#ios-spesific files
+	├── ios						#ios-spesific files
 	│   ├── Stop2TravellerClient
 	│   ├── Stop2TravellerClientTests
 	│   └── Stop2TravellerClient.xcodeproj
-	├── LICENSE		#license (MIT)
+	├── LICENSE					#license (MIT)
 	├── __mocks__
 	│   ├── react-native-localization.js
 	│   └── redux-mock-store.js
@@ -118,7 +117,7 @@ Currently there are no connections between tables. In the future when the user h
 	│   ├── redux-mock-store
 	│   ├── redux-thunk
 	│   └── whatwg-fetch
-	├── package.json			#dependencies and jest configs
+	├── package.json				#dependencies and jest configs
 	├── README.md
 	└── secrets.tar.enc
 
