@@ -1,8 +1,8 @@
 # Introduction to STOP 2.0
 
-The main purpose of the STOP 2.0 is to allow the traveler to stop the desired bus in advance. The application uses GPS and small iBeacon Bluetooth transmitters for location. If the bus doesn't have the needed infrastructure, the application can be used as only a notifier when a person should get on/leave a bus.
+The main purpose of the STOP 2.0 is to allow a traveler to stop the desired bus in advance. The application uses GPS and small iBeacon Bluetooth transmitters for location. If the bus doesn't have the needed infrastructure, the application can only be used as a notifier when a person should get on/leave a bus.
 
-This document is intended for people who want to get full picture of STOP 2.0 Architecture. Software is documented in the code and tests.
+This document is intended for people who want to get the full picture of the STOP 2.0 Architecture. Software is documented in the code and tests.
 
 # Table of Contents
  - [1. Architecture diagram](#1. Architecture diagram)
@@ -30,7 +30,7 @@ The server component includes a Python Flask server providing REST application i
  - Flask 
  - PostgreSQL
 
-Full list of requirements can be found from [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
+Full list of requirements can be found in [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
 
 ###2.2. Database
 ####Tables
@@ -45,7 +45,7 @@ Currently there are no connections between tables. In the future when the user h
 		├── docker-compose.yml
 		├── Dockerfile
 		├── init.sql			#create table
-		├── Makefile			#automatics for development and testing
+		├── Makefile			#development and testing automation
 		├── mock-hsl-api
 		│   ├── app.py
 		│   ├── Dockerfile
@@ -135,8 +135,10 @@ The front end code follows the react-native design patterns, flow and Redux para
 
 ###4.1. Used technologies
 
-The driver client is implemented twice. Both are individual components and does not relate to each other.
+The driver client has been implemented twice. Both are individual components and do not depend on each other.
 
- - Browser application implemented with JavaScript
- - Raspberry Pi component implemented with Python
+ - Browser application implemented in JavaScript, now abandoned in favor of the Python version. The initial version had an HTML GUI, but it lacked the ability to interact with hardware. The project is in the [stop2.0-driver-client](https://github.com/STOP2/stop2.0-driver-client) repository.
+
+ - Raspberry Pi component implemented in Python, which can be found in [stop2-rpi](https://github.com/STOP2/stop2-rpi).
+
 
