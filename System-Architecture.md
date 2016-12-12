@@ -7,8 +7,8 @@ This document is intended for people who want to get full picture of STOP 2.0 Ar
 # Table of Contents
  - [1. Architecture diagram](#1. Architecture diagram)
  - [2. Backend](#Backend)
-    - [2.1. Used technologies](#Used technologies)
-    - [2.2. Database](
+    - [2.1. Used technologies](#2.1. Used technologies)
+    - [2.2. Database](#2.2. Database)
  - [3. Traveller Client](#Traveller Client)
  - [4. Driver Client](#Driver Client)
 
@@ -30,7 +30,7 @@ The server component includes a Python Flask server providing REST application i
 Full list of requirements can be found from [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
 
 ###2.2. Database
-
+<img src="https://docs.google.com/drawings/d/1t3sFH_hoKAl8SAxDlfzHZqSotQXrpCo1dqhTFCB-E_4/pub?w=304&amp;h=251">
 ## Traveller Client
 
 blaabaa
