@@ -203,9 +203,10 @@ Response:
         {
             "major":"1111",
             "minor":"2222",
-            "trip_id":"HSL:1010_20161031_Su_1_1901",
-            "line":"10",
-            "direction":"1"
+            "trip_id":"HSL:1070T_20161201_Ma_2_1419",
+            "line":"70T",
+            "destination":"Kamppi via Ooppera",
+            "vehicle_type": 3
         },
         {
             "major":"1234",
