@@ -43,6 +43,7 @@ The front end code follows the react-native design patterns, flow and Redux para
 ###3.2. Structrure
 
 
+
 	├── android					#android-spesific files
 	│   ├── android.iml
 	│   ├── app
@@ -91,6 +92,7 @@ The front end code follows the react-native design patterns, flow and Redux para
 	├── package.json				#dependencies and jest configs
 	├── README.md
 	└── secrets.tar.enc
+
 
 ## Driver Client
 
