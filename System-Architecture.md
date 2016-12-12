@@ -19,12 +19,11 @@ The arrows represent the transferred data and information flow.
 
 ## Backend
 
-The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and database are wrapped in individual Docker containers.
-
-### Used Technologies
 <img src="https://docs.google.com/drawings/d/1dDuQKtCeHXNPItUirn0dzZnAAalkGce-0d3k0KQcUjc/pub?w=960&amp;h=720">
 
+### Used Technologies
 
+The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and database are wrapped in individual Docker containers.
 ## Traveller Client
 
 blaabaa
