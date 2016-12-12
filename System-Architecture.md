@@ -5,25 +5,30 @@ The main purpose of the STOP 2.0 is to allow the traveler to stop the desired bu
 This document is intended for people who want to get full picture of STOP 2.0 Architecture. Software is documented in the code and tests.
 
 # Table of Contents
- - [1. Architecture diagram](#Architecture diagram)
+ - [1. Architecture diagram](#1. Architecture diagram)
  - [2. Backend](#Backend)
     - [2.1. Used technologies](#Used technologies)
  - [3. Traveller Client](#Traveller Client)
  - [4. Driver Client](#Driver Client)
 
-## Architecture diagram
+##1. Architecture diagram
 
 <img src="https://docs.google.com/drawings/d/1QPv9s6xrtsgCB1ec4WtUeEO91kl1p74cR21Y2HFqdpM/pub?w=960&amp;h=720">
 
 The arrows represent the transferred data and information flow.
 
-## Backend
+##2. Backend
 
 <img src="https://docs.google.com/drawings/d/1dDuQKtCeHXNPItUirn0dzZnAAalkGce-0d3k0KQcUjc/pub?w=960&amp;h=720">
 
-### Used Technologies
+The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and mock data are wrapped in individual Docker containers.
 
-The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and database are wrapped in individual Docker containers.
+###2.1. Used Technologies
+ - Python 3.5
+ - Flask 
+ - PostgreSQL
+Full list of requirements can be found from [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
+
 ## Traveller Client
 
 blaabaa
