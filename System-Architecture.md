@@ -8,6 +8,7 @@ This document is intended for people who want to get full picture of STOP 2.0 Ar
  - [1. Architecture diagram](#1. Architecture diagram)
  - [2. Backend](#Backend)
     - [2.1. Used technologies](#Used technologies)
+    - [2.2. Database](
  - [3. Traveller Client](#Traveller Client)
  - [4. Driver Client](#Driver Client)
 
@@ -20,7 +21,6 @@ The arrows represent the transferred data and information flow.
 ##2. Backend
 
 <img src="https://docs.google.com/drawings/d/1dDuQKtCeHXNPItUirn0dzZnAAalkGce-0d3k0KQcUjc/pub?w=960&amp;h=720">
-
 The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and mock data are wrapped in individual Docker containers.
 
 ###2.1. Used Technologies
@@ -28,6 +28,8 @@ The server component includes a Python Flask server providing REST application i
  - Flask 
  - PostgreSQL
 Full list of requirements can be found from [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
+
+###2.2. Database
 
 ## Traveller Client
 
