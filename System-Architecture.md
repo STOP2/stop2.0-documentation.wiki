@@ -29,6 +29,7 @@ The server component includes a Python Flask server providing REST application i
  - Python 3.5
  - Flask 
  - PostgreSQL
+
 Full list of requirements can be found from [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
 
 ###2.2. Database
