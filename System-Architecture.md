@@ -41,7 +41,8 @@ Currently there are no connections between tables. In the future when the user h
 ###3.2. Structrure
 
 
-	├── android
+
+	├── android		#android-spesific files
 	│   ├── android.iml
 	│   ├── app
 	│   ├── build
@@ -53,7 +54,7 @@ Currently there are no connections between tables. In the future when the user h
 	│   ├── keystores
 	│   ├── local.properties
 	│   └── settings.gradle
-	├── app
+	├── app			#this is were most of the code is
 	│   ├── actions
 	│   ├── components
 	│   ├── config
@@ -63,23 +64,23 @@ Currently there are no connections between tables. In the future when the user h
 	│   ├── resources
 	│   ├── store
 	│   └── styles
-	├── assets
+	├── assets		#fonts
 	│   ├── gotham-rounded-book.otf
 	│   └── gotham-rounded-medium.otf
 	├── config
 	│   └── jest
-	├── coverage
+	├── coverage		#test coverage
 	│   ├── clover.xml
 	│   ├── coverage-final.json
 	│   ├── lcov.info
 	│   └── lcov-report
 	├── index.android.js
 	├── index.ios.js
-	├── ios
+	├── ios			#ios-spesific files
 	│   ├── Stop2TravellerClient
 	│   ├── Stop2TravellerClientTests
 	│   └── Stop2TravellerClient.xcodeproj
-	├── LICENSE
+	├── LICENSE		#license (MIT)
 	├── __mocks__
 	│   ├── react-native-localization.js
 	│   └── redux-mock-store.js
@@ -116,10 +117,9 @@ Currently there are no connections between tables. In the future when the user h
 	│   ├── redux-mock-store
 	│   ├── redux-thunk
 	│   └── whatwg-fetch
-	├── package.json
+	├── package.json		#dependencies and jest configs
 	├── README.md
 	└── secrets.tar.enc
-
 
 ## Driver Client
 
