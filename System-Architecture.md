@@ -8,7 +8,6 @@ This document is intended for people who want to get full picture of STOP 2.0 Ar
  - [1. Architecture diagram](#Architecture diagram)
  - [2. Backend](#Backend)
     - [2.1. Used technologies](#Used technologies)
-    - 
  - [3. Traveller Client](#Traveller Client)
  - [4. Driver Client](#Driver Client)
 
