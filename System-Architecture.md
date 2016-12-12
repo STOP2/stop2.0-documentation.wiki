@@ -37,10 +37,10 @@ Currently there are no connections between tables. In the future when the user h
 ##3. Traveller Client
 
 ###3.1. Used technologies
-
+ - React-native, Jest, Redux
+<img src="https://docs.google.com/drawings/d/12PUXjPnSZEVqcleIY8juhqUC_O67eCFhwa0ilLeORMY/pub?w=708&amp;h=634">
+The front end code follows the react-native design patterns, flow and Redux paradigm
 ###3.2. Structrure
-
-
 
 	├── android					#android-spesific files
 	│   ├── android.iml
