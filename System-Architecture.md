@@ -42,6 +42,7 @@ Currently there are no connections between tables. In the future when the user h
 The front end code follows the react-native design patterns, flow and Redux paradigm
 ###3.2. Structrure
 
+
 	├── android					#android-spesific files
 	│   ├── android.iml
 	│   ├── app
