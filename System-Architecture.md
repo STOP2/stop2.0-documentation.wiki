@@ -71,19 +71,20 @@ Currently there are no connections between tables. In the future when the user h
 
 
 
-##3. Traveller Client
+##3. Mobile App
 
 ###3.1. Used technologies
- - React-native, Jest, Redux
+ - React-native
+ - Redux as a state container for the data flow
+ - Jest snapshot tests
 <img src="https://docs.google.com/drawings/d/12PUXjPnSZEVqcleIY8juhqUC_O67eCFhwa0ilLeORMY/pub?w=708&amp;h=634">
-The front end code follows the react-native design patterns, flow and Redux paradigm
+
 ###3.2. Structrure
 
 
 
 
-		├── android					#android-spesific files
-		│   ├── android.iml
+		├── android					# Android project (for build process)
 		│   ├── app
 		│   ├── build
 		│   ├── build.gradle
@@ -91,10 +92,9 @@ The front end code follows the react-native design patterns, flow and Redux para
 		│   ├── gradle.properties
 		│   ├── gradlew
 		│   ├── gradlew.bat
-		│   ├── keystores
 		│   ├── local.properties
 		│   └── settings.gradle
-		├── app						#this is where most of the code is
+		├── app						# code base
 		│   ├── actions
 		│   ├── components
 		│   ├── config
@@ -104,32 +104,27 @@ The front end code follows the react-native design patterns, flow and Redux para
 		│   ├── resources
 		│   ├── store
 		│   └── styles
-		├── assets					#fonts
+		├── assets					# fonts
 		│   ├── gotham-rounded-book.otf
 		│   └── gotham-rounded-medium.otf
 		├── config
-		│   └── jest
-		├── coverage					#test coverage
-		│   ├── clover.xml
-		│   ├── coverage-final.json
-		│   ├── lcov.info
-		│   └── lcov-report
-		├── index.android.js
-		├── index.ios.js
-		├── ios						#ios-spesific files
+		│   └── jest                                    # http fetch mock for Jest tests
+		├── index.android.js                            # starting point for the Android app
+		├── index.ios.js                                # starting point for the iOS app (currently not in use)
+		├── ios						# iOS project (for build process)
 		│   ├── Stop2TravellerClient
 		│   ├── Stop2TravellerClientTests
 		│   └── Stop2TravellerClient.xcodeproj
-		├── LICENSE					#license (MIT)
-		├── __mocks__
+		├── LICENSE					# license (MIT)
+		├── __mocks__                                   # mocks for Jest tests
 		│   ├── react-native-localization.js
 		│   └── redux-mock-store.js
-		├── node_modules
+		├── node_modules                                # dependencies
 		│   ├── babel-eslint
 		....
-		├── package.json				#dependencies and jest configs
+		├── package.json				# list of dependencies and Jest configs
 		├── README.md
-		└── secrets.tar.enc
+		└── secrets.tar.enc                             # contains encrypted keystore and Firebase Cloud Messaging config files, these are decrypted at Travis build process
 
 ##4. Driver Client
 
