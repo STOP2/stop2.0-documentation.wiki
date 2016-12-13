@@ -102,20 +102,20 @@ Currently there are no connections between tables. In the future when the user h
 		│   └── styles
 		├── assets					# fonts
 		├── config
-		│   └── jest                                    # http fetch mock for Jest tests
-		├── index.android.js                            # starting point for the Android app
-		├── index.ios.js                                # starting point for the iOS app (currently not in use)
+		│   └── jest					# http fetch mock for Jest tests
+		├── index.android.js				# starting point for the Android app
+		├── index.ios.js				# starting point for the iOS app (currently not in use)
 		├── ios						# iOS project (only for build process)
 		│   ├── Stop2TravellerClient
 		│   └── Stop2TravellerClient.xcodeproj
 		│   └── ...
 		├── LICENSE					# license (MIT)
-		├── __mocks__                                   # mocks for Jest tests
-		├── node_modules                                # dependencies
+		├── __mocks__					# mocks for Jest tests
+		├── node_modules				# dependencies
 		....
 		├── package.json				# list of dependencies and Jest configs
 		├── README.md
-		└── secrets.tar.enc                             # contains encrypted keystore and Firebase Cloud Messaging config files, these are decrypted during the Travis build process
+		└── secrets.tar.enc				# contains encrypted keystore and Firebase Cloud Messaging config files, these are decrypted during the Travis build process
 
 ##4. Driver Client
 
