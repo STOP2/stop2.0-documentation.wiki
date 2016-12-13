@@ -7,6 +7,5 @@
 * [Tiimin käytännöt](Käytäntöjä)
 * [Definition of Done](Definiton of Done)
 * [Backend-kohtaiset ohjeet](Backend-ohjeet)
-* [Mobiili-frontend](Mobiili-frontend)
 * [REST ja json-speksaus](Back end REST API dokumentaatio) 
 * [Arkkitehtuurikuvaus](System Architecture)
