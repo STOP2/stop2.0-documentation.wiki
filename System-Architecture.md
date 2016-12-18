@@ -127,4 +127,25 @@ The driver client has been implemented twice. Both are individual components and
 
  - Raspberry Pi component implemented in Python, which can be found in [stop2-rpi](https://github.com/STOP2/stop2-rpi).
 
+###3.2. Structrure
 
+        .
+        ├── bin                    # Scripts used in development
+        │   ├── csmac              # Changes the mac address of the machine 
+        │   ├── stopreq            # Makes a stop request from the command line
+        │   └── trips              # Gets real time data from the command line
+        ├── config.ini             
+        ├── LICENSE
+        ├── pins.png
+        ├── README.md
+        ├── requirements.txt
+        └── term
+            ├── api.py             # Functions for fetching trip data from Digitransit APIs
+            ├── config.py          
+            ├── __init__.py
+            ├── main.py
+            ├── rpi.py             # Raspberry Pi stuff
+            ├── test_hslapi.py
+            ├── test_trip.py
+            ├── threads.py         # Threads for fetching data
+            └── trip.py            # The classes for representing bus trips
