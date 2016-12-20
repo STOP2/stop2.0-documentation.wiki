@@ -119,6 +119,8 @@ Currently there are no connections between tables. In the future when the user h
 
 ##4. Driver Client
 
+<img src="https://raw.githubusercontent.com/STOP2/stop2-rpi/master/STOP2%20Driver%20Client%20Architecture.png">
+
 ###4.1. Used technologies
 
 The driver client has been implemented twice. Both are individual components and do not depend on each other.
