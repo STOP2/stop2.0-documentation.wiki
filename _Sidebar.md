@@ -8,4 +8,4 @@
 * [Definition of Done](Definiton of Done)
 * [Backend-kohtaiset ohjeet](Backend-ohjeet)
 * [REST ja json-speksaus](Back end REST API dokumentaatio) 
-* [Arkkitehtuurikuvaus](System Architecture)
+* [Arkkitehtuurikuvaus](System-Architecture)
