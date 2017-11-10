@@ -5,14 +5,14 @@ The main purpose of the STOP 2.0 is to allow a traveler to stop the desired bus 
 This document is intended for people who want to get the full picture of the STOP 2.0 Architecture. Software is documented in the code and tests.
 
 # Table of Contents
- - [1. Architecture diagram](#1. Architecture diagram)
+ - [1. Architecture diagram](#1.-Architecture-diagram)
  - [2. Backend](#Backend)
-    - [2.1. Used technologies](#2.1. Used technologies)
-    - [2.2. Database](#2.2. Database)
- - [3. Traveller Client](#Traveller Client)
-    - [3.1. Used technologies](#3.1. Used technologies)
-    - [3.2. Structure](#3.2. Structure)
- - [4. Driver Client](#Driver Client)
+    - [2.1. Used technologies](#2.1.-Used-technologies)
+    - [2.2. Database](#2.2.-Database)
+ - [3. Traveller Client](#Traveller-Client)
+    - [3.1. Used technologies](#3.1.-Used-technologies)
+    - [3.2. Structure](#3.2.-Structure)
+ - [4. Driver Client](#Driver-Client)
 
 ##1. Architecture diagram
 
