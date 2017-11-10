@@ -14,31 +14,31 @@ This document is intended for people who want to get the full picture of the STO
     - [3.2. Structure](#3.2.-Structure)
  - [4. Driver Client](#Driver-Client)
 
-##1. Architecture diagram
+## 1. Architecture diagram
 
 <img src="https://docs.google.com/drawings/d/1QPv9s6xrtsgCB1ec4WtUeEO91kl1p74cR21Y2HFqdpM/pub?w=960&amp;h=720">
 
 The arrows represent the transferred data and information flow.
 
-##2. Backend
+## 2. Backend
 
 <img src="https://docs.google.com/drawings/d/1dDuQKtCeHXNPItUirn0dzZnAAalkGce-0d3k0KQcUjc/pub?w=960&amp;h=720">
 The server component includes a Python Flask server providing REST application interface and PostgreSQL database. Both the web services and mock data are wrapped in individual Docker containers.
 
-###2.1. Used Technologies
+### 2.1. Used Technologies
  - Python 3.5
  - Flask 
  - PostgreSQL
 
 Full list of requirements can be found in [requirements.txt](https://github.com/STOP2/stop2.0-backend/blob/master/requirements.txt). 
 
-###2.2. Database
-####Tables
+### 2.2. Database
+#### Tables
 <img src="https://docs.google.com/drawings/d/1t3sFH_hoKAl8SAxDlfzHZqSotQXrpCo1dqhTFCB-E_4/pub?w=609&amp;h=501">
 
 Currently there are no connections between tables. In the future when the user have to authenticate with Yle Tunnus, there should be "User" table and connection from there to Request table.
 
-###2.3. Structure
+### 2.3. Structure
 
 		.
 		├── DB-Dockerfile
@@ -71,15 +71,15 @@ Currently there are no connections between tables. In the future when the user h
 
 
 
-##3. Mobile App
+## 3. Mobile App
 
-###3.1. Used technologies
+### 3.1. Used technologies
  - React-native
  - Redux as a state container for the data flow
  - Jest snapshot tests
 <img src="https://docs.google.com/drawings/d/12PUXjPnSZEVqcleIY8juhqUC_O67eCFhwa0ilLeORMY/pub?w=708&amp;h=634">
 
-###3.2. Structrure
+### 3.2. Structrure
 
 
 
@@ -117,11 +117,11 @@ Currently there are no connections between tables. In the future when the user h
 		├── README.md
 		└── secrets.tar.enc				# contains encrypted keystore and Firebase Cloud Messaging config files, these are decrypted during the Travis build process
 
-##4. Driver Client
+## 4. Driver Client
 
 <img src="https://raw.githubusercontent.com/STOP2/stop2-rpi/master/STOP2%20Driver%20Client%20Architecture.png">
 
-###4.1. Used technologies
+### 4.1. Used technologies
 
 The driver client has been implemented twice. Both are individual components and do not depend on each other.
 
@@ -129,7 +129,7 @@ The driver client has been implemented twice. Both are individual components and
 
  - Raspberry Pi component implemented in Python, which can be found in [stop2-rpi](https://github.com/STOP2/stop2-rpi).
 
-###3.2. Structrure
+### 3.2. Structrure
 
         .
         ├── bin                    # Scripts used in development
